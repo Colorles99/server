@@ -48,7 +48,7 @@ class OrderService
         $total = 0;
         $products = [];
 
-        foreach ($payload['products'] ?? [] as $item) {
+        foreach ($payload['item'] ?? [] as $item) {
             if (! isset($item['product_uuid'])) {
                 throw new \InvalidArgumentException('Each product must include a product_uuid.');
             }
